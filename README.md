@@ -114,8 +114,8 @@ Two repositories, one research programme:
   draws on: the harness, the evidence, and a deployed program that rebuilds byte-for-byte from a clone.
 
 Neither is a product. The kernel repository's `PUBLISHING.md` records the rule both follow: publish by
-default, withhold only for third-party rights, third-party privacy, regenerable bulk data, or live
-harm — never for competitive advantage.
+default, withhold only for third-party rights, third-party privacy, or regenerable bulk data — never for
+competitive advantage.
 
 ## Citation
 
