@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: "Beyond Model Scale: Friction-Driven Environmental Improvement and Long-Horizon Local-First Autonomous Engineering"
+message: "If you use this report, please cite it as below."
+type: report
+authors:
+  - family-names: Austin
+    given-names: Shawn
+    affiliation: "17 of 12 Research"
+    email: austinsr@17of12.com
+date-released: "2026-11-28"
+version: "5"
+license: CC-BY-4.0
+repository-code: "https://github.com/17-of-12/report-001"
+url: "https://github.com/17-of-12/report-001"
+abstract: >-
+  A single instrumented case of autonomous software engineering in which a local 27B-class
+  language model, working unattended for nine hours and fifteen minutes across 31 context
+  compactions, produced a formally verified certificate in a Lean GPU-kernel codebase at zero
+  metered inference cost. The report examines the environment around a fixed model rather than
+  model scale: friction-driven environmental improvement, operational knowledge persistence across
+  compaction, and the attribution problem that makes causal claims about such environments hard.
+  It reports three measured claims that failed, one verification claim re-executed independently,
+  and six that remain recorded evidence.
+keywords:
+  - autonomous software engineering
+  - local language models
+  - formal verification
+  - Lean
+  - GPU kernels
+  - context compaction
+  - environmental improvement
+preferred-citation:
+  type: report
+  title: "Beyond Model Scale: Friction-Driven Environmental Improvement and Long-Horizon Local-First Autonomous Engineering"
+  authors:
+    - family-names: Austin
+      given-names: Shawn
+  year: 2026
+  publisher:
+    name: "17 of 12 Research"
+  version: "Technical Report 001, revision 5"
