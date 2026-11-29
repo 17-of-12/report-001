@@ -105,6 +105,18 @@ contain the operator's private working conversation — but every number in the 
 from `data/` plus the documents here, and the derivation scripts are named in
 [`docs/DATASET.md`](docs/DATASET.md).
 
+## Where this work sits
+
+Two repositories, one research programme:
+
+- **this report** — the methodology, its measurements, and the three claims that failed.
+- **[loom-optimized](https://github.com/17-of-12/loom-optimized)** — the GPU-kernel work the case study
+  draws on: the harness, the evidence, and a deployed program that rebuilds byte-for-byte from a clone.
+
+Neither is a product. The kernel repository's `PUBLISHING.md` records the rule both follow: publish by
+default, withhold only for third-party rights, third-party privacy, regenerable bulk data, or live
+harm — never for competitive advantage.
+
 ## Citation
 
 `CITATION.cff` is at the root, so GitHub offers **Cite this repository**. Plain text:
