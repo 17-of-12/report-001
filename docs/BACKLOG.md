@@ -66,3 +66,21 @@ These are recorded so they are not lost and not re-litigated. **None blocks publ
 2. **Pre-register the decision rule before the first run**, computed by script, pasted in the report. `EXPERIMENTAL-DESIGN.md` §0b holds the corrected rules; a CI spanning zero is inconclusive, not a null result.
 3. **Publish the null.** Three of the sixteen corrections in `CORRECTIONS-LOG.md` were errors of overstatement, and every one was caught by a reader rather than by us.
 4. **Record it here or it did not happen.** A finding that lives only in a transcript is invisible to the next engineer.
+
+**Question (added 2026-12-02).** Can the record a long-horizon agent leaves behind be shown to be *intact* — not
+merely present? The report measures friction reporting and compaction survival by reading transcripts; it has no
+way to distinguish "this finding was never recorded" from "this finding was recorded and later lost, rewritten or
+compacted away".
+
+**Why it is open.** arXiv:2611.23346 (verified against the arXiv API 2026-12-01) proposes state-transfer auditing
+for agent harnesses: hash-chained records, context-compaction monitoring, persistent-memory provenance,
+least-privilege capabilities and transactional recovery, evaluated across 240 fault-injection trajectories with
+microsecond-scale monitoring overhead. Every one of those is a threat this report names in §12 and none is
+currently instrumented.
+
+**What would answer it.** A hash-chained append log for the friction ledger, plus a fault-injection arm that
+deletes a record, rewrites one, and compacts one away, each of which the log must detect. The cheap half is the
+chain; the fault-injection harness is what makes it a measurement.
+
+**Cost if attempted.** 1-2 days, $0 inference. Ordering constraint: this is only worth doing once the friction
+ledger itself is stable, so it follows the defect-population item above rather than running beside it.
