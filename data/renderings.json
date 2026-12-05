@@ -265,6 +265,18 @@
             "143"
           ],
           "why": "the 143 k compaction trigger threshold in R-3 (a configuration, not a result)"
+        },
+        {
+          "tokens": [
+            "17"
+          ],
+          "why": "17 of 12 Research, the publisher name"
+        },
+        {
+          "tokens": [
+            "35"
+          ],
+          "why": "35 B mixture-of-experts model size (27 B / 35 B fleet description)"
         }
       ]
     },
@@ -572,6 +584,18 @@
             "143"
           ],
           "why": "the 143 k compaction trigger threshold in R-3 (a configuration, not a result)"
+        },
+        {
+          "tokens": [
+            "17"
+          ],
+          "why": "17 of 12 Research, the publisher name"
+        },
+        {
+          "tokens": [
+            "35"
+          ],
+          "why": "35 B mixture-of-experts model size (27 B / 35 B fleet description)"
         }
       ]
     },
@@ -623,6 +647,12 @@
           "scale": 1,
           "fmt": "%.1f",
           "why": "the recorded 18.272 s re-verification, printed to one decimal"
+        },
+        {
+          "tokens": [
+            "17"
+          ],
+          "why": "17 of 12 Research, the publisher name"
         }
       ]
     }

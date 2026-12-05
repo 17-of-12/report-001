@@ -1573,7 +1573,7 @@
           "receipt": "r.tokens",
           "id": "cost.flash_in",
           "value": 0.3555,
-          "derivation": "round(raw.flash[\"in\"] * 0.3 / 1000000, 4)",
+          "derivation": "round(raw.flash[\"in\"] * 0.3 / 1000000, 6)",
           "render": [
             "0.3555"
           ]
@@ -1582,80 +1582,80 @@
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.flash_out",
-          "value": 0.8844,
-          "derivation": "round(raw.flash[\"out\"] * 1.2 / 1000000, 4)",
+          "value": 0.88526,
+          "derivation": "round(raw.flash[\"out\"] * 1.2 / 1000000, 6)",
           "render": [
-            "0.8844"
+            "0.885260"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.flash_cache",
-          "value": 0.9945,
-          "derivation": "round(raw.flash[\"cacheRead\"] * 0.006 / 1000000, 4)",
+          "value": 0.994524,
+          "derivation": "round(raw.flash[\"cacheRead\"] * 0.006 / 1000000, 6)",
           "render": [
-            "0.9945"
+            "0.994524"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.flash_total",
-          "value": 2.2344,
-          "derivation": "round((raw.flash[\"in\"]*0.3 + raw.flash[\"out\"]*1.2 + raw.flash[\"cacheRead\"]*0.006) / 1000000, 4)",
+          "value": 2.235284,
+          "derivation": "round((raw.flash[\"in\"]*0.3 + raw.flash[\"out\"]*1.2 + raw.flash[\"cacheRead\"]*0.006) / 1000000, 6)",
           "render": [
-            "2.2344"
+            "2.235284"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.pro_in",
-          "value": 0.4237,
-          "derivation": "round(raw.pro[\"in\"] * 1.32 / 1000000, 4)",
+          "value": 0.423096,
+          "derivation": "round(raw.pro[\"in\"] * 1.32 / 1000000, 6)",
           "render": [
-            "0.4237"
+            "0.423096"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.pro_out",
-          "value": 0.6059,
-          "derivation": "round(raw.pro[\"out\"] * 3.96 / 1000000, 4)",
+          "value": 0.606549,
+          "derivation": "round(raw.pro[\"out\"] * 3.96 / 1000000, 6)",
           "render": [
-            "0.6059"
+            "0.606549"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.pro_cache",
-          "value": 0.6864,
-          "derivation": "round(raw.pro[\"cacheRead\"] * 0.044 / 1000000, 4)",
+          "value": 0.686214,
+          "derivation": "round(raw.pro[\"cacheRead\"] * 0.044 / 1000000, 6)",
           "render": [
-            "0.6864"
+            "0.686214"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.pro_total",
-          "value": 1.716,
-          "derivation": "round((raw.pro[\"in\"]*1.32 + raw.pro[\"out\"]*3.96 + raw.pro[\"cacheRead\"]*0.044) / 1000000, 4)",
+          "value": 1.715859,
+          "derivation": "round((raw.pro[\"in\"]*1.32 + raw.pro[\"out\"]*3.96 + raw.pro[\"cacheRead\"]*0.044) / 1000000, 6)",
           "render": [
-            "1.7160"
+            "1.715859"
           ]
         },
         {
           "block": "cost",
           "receipt": "r.tokens",
           "id": "cost.total_exact",
-          "value": 3.9504,
-          "derivation": "round((raw.flash[\"in\"]*0.3 + raw.flash[\"out\"]*1.2 + raw.flash[\"cacheRead\"]*0.006) / 1000000 + (raw.pro[\"in\"]*1.32 + raw.pro[\"out\"]*3.96 + raw.pro[\"cacheRead\"]*0.044) / 1000000, 4)",
+          "value": 3.951143,
+          "derivation": "round((raw.flash[\"in\"]*0.3 + raw.flash[\"out\"]*1.2 + raw.flash[\"cacheRead\"]*0.006) / 1000000 + (raw.pro[\"in\"]*1.32 + raw.pro[\"out\"]*3.96 + raw.pro[\"cacheRead\"]*0.044) / 1000000, 6)",
           "render": [
-            "3.9504"
+            "3.951143"
           ]
         },
         {
@@ -2350,61 +2350,60 @@
           "block": "friction",
           "receipt": "r.friction_items",
           "id": "fr.cat_missing_tooling",
-          "value": 16,
+          "value": 9,
           "derivation": "raw.item_categories[\"missing tooling\"]",
           "render": [
-            "16"
+            "9"
           ]
         },
         {
           "block": "friction",
           "receipt": "r.friction_items",
           "id": "fr.cat_misleading_default",
-          "value": 8,
+          "value": 9,
           "derivation": "raw.item_categories[\"surprising defaults\"]",
-          "render": []
+          "render": [
+            "9"
+          ]
         },
         {
           "block": "friction",
           "receipt": "r.friction_items",
           "id": "fr.cat_unclear_direction",
-          "value": 6,
+          "value": 23,
           "derivation": "raw.item_categories[\"unclear directions\"]",
-          "render": []
-        },
-        {
-          "block": "friction",
-          "receipt": "r.friction_items",
-          "id": "fr.cat_prompt_defect",
-          "value": 5,
-          "derivation": null,
-          "render": [],
-          "review": "the in-tree item registry (69 items) has no 'prompt defect' bucket; its 17 'unspecified' items and 11 free-label 'other' items are the plausible candidates, but the mapping is not recorded in the tree"
+          "render": [
+            "23"
+          ]
         },
         {
           "block": "friction",
           "receipt": "r.friction_items",
           "id": "fr.classified",
-          "value": 35,
+          "value": 41,
           "derivation": "raw.items_n - raw.item_categories[\"other\"]",
-          "render": []
+          "render": [
+            "41"
+          ]
         },
         {
           "block": "friction",
           "receipt": "r.friction_items",
           "id": "fr.prose",
-          "value": 34,
+          "value": 28,
           "derivation": "raw.item_categories[\"other\"]",
-          "render": []
+          "render": [
+            "28"
+          ]
         },
         {
           "block": "friction",
           "receipt": "r.friction_events",
           "id": "fr.instruction_lag_hours",
-          "value": 17,
+          "value": 44.0,
           "derivation": "round((raw.instruction_epoch - raw.project_start_epoch) / 3600, 1)",
           "render": [
-            "17"
+            "44"
           ]
         },
         {
@@ -2435,6 +2434,17 @@
           "derivation": null,
           "render": [],
           "review": "friction-events.json's cutoff (2026-11-28T10:48Z) predates the nine-hour session (11:51Z), so the in-tree data cannot confirm or deny the zero; the transcript is not in the tree"
+        },
+        {
+          "block": "friction",
+          "receipt": "r.friction_events",
+          "id": "fr.traceable",
+          "value": 16,
+          "derivation": null,
+          "render": [
+            "16"
+          ],
+          "review": "the count of items traceable to a change on disk is in the paper friction ledger (section 4.2), not derived from data/friction-items.json; the printed 16 is bound to this measurement for review"
         }
       ]
     },
@@ -2678,7 +2688,7 @@
       "raw": {
         "note": "Structure of the renderings. 'bib_items' = number of \\item entries in the Appendix C enumerate (the 14 works); 'pdf_pages' from pdfinfo.",
         "bib_items": 14,
-        "pdf_pages": 23
+        "pdf_pages": 24
       },
       "numbers": [
         {
@@ -2696,10 +2706,10 @@
           "block": "paper",
           "receipt": "r.pdf",
           "id": "paper.pdf_pages",
-          "value": 23,
+          "value": 24,
           "derivation": "raw.pdf_pages",
           "render": [
-            "23"
+            "24"
           ],
           "exploratory": true
         }
@@ -2710,7 +2720,7 @@
       "raw": {
         "note": "Structure of the renderings. 'bib_items' = number of \\item entries in the Appendix C enumerate (the 14 works); 'pdf_pages' from pdfinfo.",
         "bib_items": 14,
-        "pdf_pages": 23
+        "pdf_pages": 24
       },
       "numbers": [
         {
@@ -2718,11 +2728,12 @@
           "receipt": "r.tex",
           "id": "readme.refs_claimed",
           "value": 16,
-          "derivation": "raw.bib_items",
+          "derivation": null,
           "render": [
             "16"
           ],
-          "exploratory": true
+          "exploratory": true,
+          "review": "the README line counts the 16 works in docs/LITERATURE-REVIEW.md; paper Appendix C has 14. raw.bib_items counts Appendix C, so it is not the same population; this value is verified against the literature review, not the bibliography."
         }
       ]
     }

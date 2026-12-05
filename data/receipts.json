@@ -47,14 +47,14 @@
       "id": "r.tex",
       "kind": "file",
       "path": "paper/REPORT-001-v5.tex",
-      "sha256": "ca3df37915c14184d330ad552a2d7d03b5b2c9b5ad854221af0859f52520e7cd",
+      "sha256": "9e1af7dfa89a184dc7979d426058e0e1e8975e1cfc2b43bacf590e00be39d91f",
       "note": "LaTeX source"
     },
     {
       "id": "r.pdf",
       "kind": "file",
       "path": "paper/REPORT-001-v5.pdf",
-      "sha256": "c3d6b8b6cba04dbcb336ad6d48b4a40fff32ec1bfa15d659faf306cd8dc4a4ca",
+      "sha256": "3219b6a70c7ecf524b79fd41f2cf82f7a7edb10492d8860377e7fe97d05ce144",
       "note": "typeset report"
     }
   ]

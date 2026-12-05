@@ -2,7 +2,7 @@
   "schema": "research-gate/references/1",
   "_doc": [
     "The 14 works of Appendix C were verified by identifier against the arXiv API on 28 November 2026 (paper sections 10.7 and D).",
-    "No per-reference evidence record is registered in the tree, so the references layer reports UNAVAILABLE rather than 14 orphan FAILs; the count is checked by paper.refs_n (14 items) against the paper's 'fourteen works' and the README's '16 references' (readme.refs_claimed)."
+    "The README's '16 references' counts the 16 works in docs/LITERATURE-REVIEW.md, a different population from Appendix C's 14. The two counts are separately registered as readme.refs_claimed and paper.refs_n; no per-reference record is registered in the tree, so the references layer reports UNAVAILABLE rather than 14 orphan FAILs."
   ],
   "references": []
 }

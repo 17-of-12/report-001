@@ -19,13 +19,13 @@
         "fr.cat_missing_tooling",
         "fr.cat_misleading_default",
         "fr.cat_unclear_direction",
-        "fr.cat_prompt_defect",
         "fr.classified",
         "fr.prose",
         "fr.instruction_lag_hours",
         "fr.path_fix_before",
         "fr.path_fix_after",
-        "fr.nine_hour_friction"
+        "fr.nine_hour_friction",
+        "fr.traceable"
       ]
     },
     {

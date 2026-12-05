@@ -39,6 +39,18 @@ The archive is frozen and is **not** edited. This entry is the erratum. Anyone c
 
 ---
 
+## Entries 21-25, added 2026-12-05 after the research-gate review
+
+| # | what was published | what the evidence showed | what changed |
+|---|---|---|---|
+| 21 | Cost components `$0.3555 + $0.8844 + $0.9945 = $2.2344` and `$0.4237 + $0.6059 + $0.6864 = $1.7160`, total `$3.9504`. | `data/tokens_by_model.json` holds 737,717 flash output tokens and 153,169 pro output tokens. At the published prices the components are 0.885260 and 0.606549, not 0.8844 and 0.6059; the total is 3.951143. The old values correspond to a different aggregation (about 737,000 flash output tokens), which §11.1 did not name. | The manuscript, claims and measurements now use six-decimal components that sum exactly; the reported total remains $3.95. |
+| 22 | "Sixty-nine items were collected; agents classified 35 themselves (16 missing tooling, 8 misleading default, 6 unclear direction, 5 prompt defect), and 34 arrived as prose." | The in-tree 69-item registry holds 23 unclear directions, 9 surprising defaults, 9 missing tooling and 28 other. No partition yields 16/8/6/5. The registry's classified count is 41 and its prose count is 28. | §4.1 now reports the registry counts. The unsupported prompt-defect bucket is removed. The printed "sixteen traceable" count is registered as `fr.traceable`. |
+| 23 | "Seventeen hours into the project, the floor file gained a section requiring ... a friction section." | `data/friction-items.json` records the instruction commit at 2026-11-25T20:10:17Z; the project start epoch gives 44.0 h. The 17 h reading came from the older, local-offset timestamp. | §4.1 now says "Forty-four hours". |
+| 24 | README: "16 references, each verified against the arXiv API." Gate binding: `readme.refs_claimed` derived from `raw.bib_items`. | The README line describes the 16 works in `docs/LITERATURE-REVIEW.md`; Appendix C has 14. Both counts are true of different populations. The gate had compared the README count with the paper bibliography. | The binding now has a review note naming both populations; README and Appendix C are unchanged. This was a registry error, not a manuscript correction. |
+| 25 | `release.json` named revisions 1-4 in `supersedes` but recorded no tag, revision or archived file for them. | The revisions exist outside this repository: revision 1 in the frozen package's `manuscript/archive-revision-1`, revisions 2-4 in the casestudy tree and the frozen package. A correction that deletes what it corrects is not a correction. | The three files for each revision (Markdown, LaTeX, PDF) are archived under `release/v1`-`release/v4` and listed in the release manifest, so the `supersedes` entries now resolve. |
+
+**Typesetting.** The corrected manuscript was rebuilt with lualatex. The PDF is 24 pages under the current font metrics; the previous PDF was 23. `README.md` and the `paper.pdf_pages` measurement are updated from 23 to 24. No prose changed in that rebuild beyond the corrections above.
+
 ## What the log is for
 
 Two observations from keeping it:
