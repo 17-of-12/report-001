@@ -67,7 +67,7 @@ control arm was ever run.
 
 | path | what it is |
 |---|---|
-| [`paper/REPORT-001-v5.pdf`](paper/REPORT-001-v5.pdf) | the report, 23 pages — start here |
+| [`paper/REPORT-001-v5.pdf`](paper/REPORT-001-v5.pdf) | the report, 24 pages — start here |
 | [`paper/REPORT-001-v5.md`](paper/REPORT-001-v5.md) | canonical markdown source |
 | [`paper/REPORT-001-v5.tex`](paper/REPORT-001-v5.tex) | LaTeX source of the PDF |
 | [`paper/figs/`](paper/figs/) | architecture and timeline figures (PDF + PNG) |

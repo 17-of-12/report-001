@@ -120,7 +120,7 @@ The framework therefore survives in weakened form. The environment's value in th
 
 ### 4.1 The protocol
 
-Seventeen hours into the project, the floor file gained a section requiring every agent to end its report with a friction section: unclear or contradictory directions, tool defaults that surprised it, tooling it needed and did not have. The orchestrator adjudicated each item, recorded the decision in a ledger, and folded accepted items into the environment before the next dispatch. A friction line was a required deliverable, not a complaint box.
+Forty-four hours into the project, the floor file gained a section requiring every agent to end its report with a friction section: unclear or contradictory directions, tool defaults that surprised it, tooling it needed and did not have. The orchestrator adjudicated each item, recorded the decision in a ledger, and folded accepted items into the environment before the next dispatch. A friction line was a required deliverable, not a complaint box.
 
 ### 4.2 What the instruction did
 
@@ -131,7 +131,7 @@ Seventeen hours into the project, the floor file gained a section requiring ever
 
 Counting rule: 116 dispatched sessions belong to this project, from an event set of 118; one belongs to a different project and one is a research dispatch from the evidence collection, both excluded. This is an **uncontrolled observational before-and-after comparison** — the instruction was never withheld from a comparison set, no arm was randomised, and the dispatches differ in task, model and length. It establishes compliance, not efficacy.
 
-Sixty-nine items were collected; agents classified 35 themselves (16 missing tooling, 8 misleading default, 6 unclear direction, 5 prompt defect), and 34 arrived as prose. Sixteen are traceable to a specific change on disk: a counter-extraction tool, three generations of a kernel line index, a fixture-provenance gate that refuses an out-of-bounds case before the card is touched, deploy-script refusal paths, and a measurement-methodology repair that invalidated a class of earlier benchmark numbers.
+Sixty-nine items were collected; the registry classifies 41 of them (23 unclear direction, 9 surprising default, 9 missing tooling), and 28 arrived as prose. Sixteen are traceable to a specific change on disk: a counter-extraction tool, three generations of a kernel line index, a fixture-provenance gate that refuses an out-of-bounds case before the card is touched, deploy-script refusal paths, and a measurement-methodology repair that invalidated a class of earlier benchmark numbers.
 
 ### 4.3 Where it failed
 
@@ -530,7 +530,7 @@ Two qualifications. It is a statement about arithmetic — that the assumed quan
 
 ### 11.1 Direct costs
 
-The nine-hour session cost **$0** in metered inference. The six-day study cost **$3.9504**, reported as $3.95. Components, from per-model token counts against published prices: a flash-tier model at $0.30 / $1.20 / $0.006 per million input / output / cached-read tokens gives $0.3555 + $0.8844 + $0.9945 = $2.2344 for 738 turns; a pro-tier model at $1.32 / $3.96 / $0.044 gives $0.4237 + $0.6059 + $0.6864 = $1.7160 for 165 turns. The components round to $2.24 and $1.72, whose sum is $3.96 — rounding in presentation, not arithmetic. Electricity for local inference is approximately 13.6 kWh, about $1.63.
+The nine-hour session cost **$0** in metered inference. The six-day study cost **$3.951143**, reported as $3.95. Components, from per-model token counts against published prices: a flash-tier model at $0.30 / $1.20 / $0.006 per million input / output / cached-read tokens gives $0.3555 + $0.885260 + $0.994524 = $2.235284 for 738 turns; a pro-tier model at $1.32 / $3.96 / $0.044 gives $0.423096 + $0.606549 + $0.686214 = $1.715859 for 165 turns. The components round to $2.24 and $1.72, whose sum is $3.96 — rounding in presentation, not arithmetic. Electricity for local inference is approximately 13.6 kWh, about $1.63.
 
 ### 11.2 What is excluded
 

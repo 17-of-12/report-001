@@ -124,7 +124,7 @@
       "where": [
         "paper"
       ],
-      "text": "The six-day study cost \\textbf{\\$3.9504}, reported as \\$3.95.",
+      "text": "The six-day study cost \\textbf{\\$3.951143}, reported as \\$3.95.",
       "metrics": [
         "cost.total_exact",
         "cost.total_reported"
@@ -135,7 +135,7 @@
       "where": [
         "paper"
       ],
-      "text": "\\$0.3555 + \\$0.8844 + \\$0.9945 = \\$2.2344 for 738 turns; a pro-tier model at \\$1.32 / \\$3.96 / \\$0.044 gives \\$0.4237 + \\$0.6059 + \\$0.6864 = \\$1.7160 for 165 turns",
+      "text": "\\$0.3555 + \\$0.885260 + \\$0.994524 = \\$2.235284 for 738 turns; a pro-tier model at \\$1.32 / \\$3.96 / \\$0.044 gives \\$0.423096 + \\$0.606549 + \\$0.686214 = \\$1.715859 for 165 turns",
       "metrics": [
         "cost.flash_in",
         "cost.flash_out",
@@ -214,15 +214,15 @@
       "where": [
         "paper"
       ],
-      "text": "Sixty-nine items were collected; agents classified 35 themselves (16 missing tooling, 8 misleading default, 6 unclear direction, 5 prompt defect), and 34 arrived as prose.",
+      "text": "Sixty-nine items were collected; the registry classifies 41 of them (23 unclear direction, 9 surprising default, 9 missing tooling), and 28 arrived as prose. Sixteen are traceable to a specific change on disk: a counter-extraction tool, three generations of a kernel line index, a fixture-provenance gate that refuses an out-of-bounds case before the card is touched, deploy-script refusal paths, and a measurement-methodology repair that invalidated a class of earlier benchmark numbers.",
       "metrics": [
         "fr.items_total",
         "fr.classified",
         "fr.cat_missing_tooling",
         "fr.cat_misleading_default",
         "fr.cat_unclear_direction",
-        "fr.cat_prompt_defect",
-        "fr.prose"
+        "fr.prose",
+        "fr.traceable"
       ]
     },
     {
@@ -230,7 +230,7 @@
       "where": [
         "paper"
       ],
-      "text": "Seventeen hours into the project, the floor file gained a section requiring every agent to end its report with a friction section",
+      "text": "Forty-four hours into the project, the floor file gained a section requiring every agent to end its report with a friction section",
       "metrics": [
         "fr.instruction_lag_hours"
       ]

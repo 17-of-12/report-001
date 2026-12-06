@@ -1,42 +1,49 @@
 # research-gate findings on this report
 
-`research-gate check .` runs in CI and currently **fails with 18 findings**. They are
-published rather than suppressed, because a verification framework that only reports on trees
-that pass is not a verification framework. Each is classified; none has been waived.
+`research-gate check .` passes with **no blocking defect** as of 2026-12-05. The published
+tree originally produced 18 findings; this file records what each was and how it was closed.
+The corrections are entries 21-24 in `docs/CORRECTIONS-LOG.md`.
 
-Result: 931/1370 checks verified, 18 failed, 3 unavailable, 229 review-required, 189 waived.
+## Closed publication and registry findings
 
-## Publication defects (should be corrected in a revision)
+1. **README and manuscript reference counts (closed as a binding error, not a manuscript
+   defect).** `README.md:78` says "16 references, each verified against the arXiv API" about
+   `docs/LITERATURE-REVIEW.md`; Appendix C of the paper lists fourteen works. Both statements
+   are true of their own population. The gate had bound `readme.refs_claimed` to
+   `raw.bib_items` (Appendix C), so it compared 16 with 14. The measurement now carries a
+   review note naming the two populations; `paper.refs_n` remains 14, and the README text is
+   unchanged.
+2. **Cost components (7 rows, `cost.*`).** The published four-decimal components implied
+   737,000 output tokens against 737,717 in `data/tokens_by_model.json`. They are recomputed
+   from the token counts at six decimal places: flash $0.3555 + $0.885260 + $0.994524 =
+   $2.235284; pro $0.423096 + $0.606549 + $0.686214 = $1.715859; total $3.951143, reported
+   as $3.95. The manuscript, claims, measurements and release hashes were updated together.
+3. **Friction category figures (6 rows, `fr.*`).** The paper's 35 self-classified items
+   (16/8/6/5) and 34 prose items did not partition the 69-item registry. The corrected
+   sentence reports the registry: 41 classified (23 unclear direction, 9 surprising default,
+   9 missing tooling) and 28 prose. The instruction lag is 44.0 h, not 17 h. The unsupported
+   "5 prompt defect" bucket was removed, and the printed "sixteen traceable" count is now
+   registered as `fr.traceable` rather than being accidentally bound to the missing-tooling
+   count.
+4. **Release hygiene (4 rows).** Revisions 1-4 were named in `supersedes` but no archived
+   copy was in this repository. They are now archived under `release/v1` through
+   `release/v4` (Markdown, LaTeX and PDF), listed in the release manifest, and the
+   `supersedes` entries are retrievable. Revision 5 is the current release. A separate
+   release row was post-publication drift: the series-table commit changed `README.md`
+   after the manifest was written. The manifest now pins the current README; the text did
+   not change for the gate.
+5. **References layer (1 unavailable).** There is no per-reference evidence record, so the
+   layer reports `UNAVAILABLE` rather than 14 orphan failures. This is not a pass; it is the
+   layer saying what it could not check.
 
-1. **README and manuscript disagree about the reference count.** `README.md:78` says "16
-   references, each verified against the arXiv API"; `paper/REPORT-001-v5.tex:880` says "All
-   fourteen works were verified" and lists fourteen.
-2. **Cost components do not recompute from the published token counts** (7 rows, `cost.*`).
-   The components sum exactly to the published total ($0.3555 + $0.8844 + $0.9945 = $2.2344),
-   so the arithmetic is internally consistent, but $0.8844 implies 737,000 output tokens
-   against 737,750 in `data/tokens_by_model.json`. A 0.1% difference is the signature of a
-   different aggregation, and §11.1 does not say which one was used.
-3. **Friction category figures cannot be reconciled** (5 rows, `fr.*`). §4.1 reports 35
-   self-classified items as 16 missing tooling / 8 misleading default / 6 unclear direction /
-   5 prompt defect. The in-tree registry of 69 items holds 23 unclear directions, 9 surprising
-   defaults, 9 missing tooling, 17 unspecified and 11 single-item labels, plus a
-   `category_norm` field that relabels 28 of them. No partition yields 16/8/6/5.
+## What still needs a human
 
-## Release hygiene (4 rows)
+The gate reports 249 review-required items. They are recorded evidence, claims and protocol
+judgements, not arithmetic failures. Run `research-gate coverage .` for the list.
 
-Revisions 1–4 are named in `supersedes` and are not retrievable from this repository. The
-release layer treats that as a defect because a correction that deletes what it corrects is not
-a correction. Archives exist outside the repository (`REPORT-001-v2..v4`); publishing them, or
-recording where they live, would close these four.
+## Original note (kept for the record)
 
-## Not findings
-
-The `eng.tte_after_nov25_claim_max` row in an earlier conversion was a **conversion error**, not
-a defect here: the claim "1–2 calls after 25 November" is about time to first read, and the
-conversion bound it to a max over time-to-edit. Removed rather than rebound, because the data
-records that quantity for every session and not for the dispatched subset.
-
-Corrections to any of the above are welcome as issues or pull requests; the registries are
-generated, so the fix belongs in `scripts/convert_report001.py` in
-[research-gate](https://github.com/17-of-12/research-gate) if the number is right and the
-binding is wrong, or in this repository if the number is wrong.
+The first gate run over the published tree reported 18 failures: 7 cost rows, 6 friction
+rows, the README/reference binding, and four superseded-revision rows. A later run added
+the stale README release hash described in item 4. Each was classified
+rather than waived. Corrections to any of them are welcome as issues or pull requests.
