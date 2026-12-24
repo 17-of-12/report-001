@@ -138,7 +138,7 @@ competitive advantage.
 
 ## Licence
 
-Report, figures and documents: **CC BY 4.0**. Code and datasets: **MIT**. See
+Report, figures and documents: **CC BY 4.0**. Code and datasets: **MITNC-1.0**. See
 [`LICENSE.md`](LICENSE.md). Third-party material is identified in [`NOTICE.md`](NOTICE.md) and is
 not redistributed here.
 
